@@ -105,6 +105,7 @@ nav .right a:hover {
 
 .hero-section .text {
     flex: 5;
+    margin-bottom: 20px;
 }
 
 .hero-section .text h2 {
